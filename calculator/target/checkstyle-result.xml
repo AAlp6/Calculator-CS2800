@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<checkstyle version="10.9.3">
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/Type.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/Driver.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/AsciiView.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/InvalidExpression.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/Symbol.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/CalcView.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/Entry.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/BadTypeException.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/ViewInterface.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/Calculator.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/CalcModel.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/Stack.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/OpType.java">
+</file>
+<file name="/home/cim/ug/zlac205/Year2/SoftwareEng/EclipseWorkspace/calculator/src/main/java/uk/ac/rhul/cs2800/CalcController.java">
+</file>
+</checkstyle>
