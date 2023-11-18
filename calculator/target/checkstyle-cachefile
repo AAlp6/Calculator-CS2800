@@ -1,8 +1,9 @@
-#Sat Nov 18 17:41:19 GMT 2023
+#Sat Nov 18 18:25:12 GMT 2023
 configuration*?=BEE4242EEFBCF61F9704BEA42E40D6E07D39D8A5
 /home/cim/ug/zlac205/git-repos/CS2800/calculator/src/main/java/uk/ac/rhul/cs2800/Driver.java=1699479725053
 /home/cim/ug/zlac205/git-repos/CS2800/calculator/src/main/java/uk/ac/rhul/cs2800/Entry.java=1697540556762
 /home/cim/ug/zlac205/git-repos/CS2800/calculator/src/main/java/uk/ac/rhul/cs2800/Stack.java=1700328435437
+/home/cim/ug/zlac205/git-repos/CS2800/calculator/src/main/java/uk/ac/rhul/cs2800/OpStack.java=1700330594009
 /home/cim/ug/zlac205/git-repos/CS2800/calculator/src/main/java/uk/ac/rhul/cs2800/InvalidExpression.java=1699479744729
 /home/cim/ug/zlac205/git-repos/CS2800/calculator/src/main/java/uk/ac/rhul/cs2800/NumStack.java=1700154473360
 /home/cim/ug/zlac205/git-repos/CS2800/calculator/src/main/java/uk/ac/rhul/cs2800/CalcView.java=1699479829923
