@@ -7,7 +7,7 @@ import java.util.EmptyStackException;
  * 
  * @author Alex Aleksandar
  */
-public class OpStack  {
+public class OpStack {
   Stack opStack = new Stack();
 
   /**

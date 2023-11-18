@@ -1,1 +1,5 @@
-/target/
+target/
+.checkstyle
+.classpath
+.project
+.settings
