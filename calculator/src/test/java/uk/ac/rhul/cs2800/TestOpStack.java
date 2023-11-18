@@ -103,7 +103,7 @@ class TestOpStack {
     for (int i = 0; i < 990; i++) {
       opStack.pop();
     }
-    assertEquals(opStack.top(), Symbol.PLUS, "Test if the top of the stack is equal to 9.0");
+    assertEquals(opStack.top(), Symbol.PLUS, "Test if the top of the stack is equal to plus");
     assertEquals(opStack.size(), 10,
         "Test if 1000 items can be added to the stack and 990 removed");
   }
