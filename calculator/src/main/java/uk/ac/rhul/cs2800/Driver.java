@@ -8,20 +8,24 @@ public class Driver {
   /**
    * The entry point for the calculator.
    * 
-   * @param args ignored - could be used to choose which view to load in future?
+   * @param args - used to choose which view to load
    */
   public static void main(String[] args) {
-    ViewInterface view = new CalcView(); //AsciiView();
+    ViewInterface view = null;
 
     CalcModel model = new CalcModel();
-    System.out.println("hello");
 
-    // Decide which view to build.
+    // Decide which view to build
+    // GUI view is default.
     if (System.console() == null) {
-      System.out.println("hello");
-      view = CalcView.getInstance();
+      view = new CalcView();
     }
-    
+
+    else {
+      view = new AsciiView();
+    }
+    view = CalcView.getInstance();
+
     new CalcController(model, view);
     // All ready so begin the interface.
     view.startView();
