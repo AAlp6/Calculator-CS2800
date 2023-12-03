@@ -42,7 +42,6 @@ class TestStrStack {
     assertEquals(strStack.size(), 1000, "Test if 1000 items can be added to the stack");
   }
 
-
   @Test
   void testPop() throws EmptyStackException, BadTypeException {
     strStack.push("Dog");
@@ -68,7 +67,6 @@ class TestStrStack {
         assertThrows(EmptyStackException.class, () -> strStack.pop(), "Can't pop an empty stack");
   }
 
-
   @Test
   void testPopReturn() throws EmptyStackException, BadTypeException {
     strStack.push("Dog");
@@ -77,13 +75,11 @@ class TestStrStack {
     assertEquals(strStack.size(), 1, "Test if popping an element decrements stack size");
   }
 
-
   @Test
   void testTopEmpty() {
     EmptyStackException e = assertThrows(EmptyStackException.class, () -> strStack.top(),
         "Can't use top on an empty stack");
   }
-
 
   @Test
   void testTop() throws EmptyStackException, BadTypeException {
@@ -93,7 +89,6 @@ class TestStrStack {
     strStack.pop();
     assertEquals(strStack.top(), "Cat", "Test if the top of the stack is equal to Cat");
   }
-
 
   @Test
   void testAllOps() throws EmptyStackException, BadTypeException {

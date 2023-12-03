@@ -11,15 +11,6 @@ class TestEntry {
 
   private Entry tryEntry;
 
-  // Test 1
-  // Construction passed first try (After creating Entry)
-  // Methods: getSymbol, getString, getValue getType were added (getSymbol and getString were added
-  // after badTypeException was created).
-  // getSymbol and getString were called correctly, but initially returned null
-  // Created BadTypeException
-  // Added validation to each of these methods, checking if the type of the Entry matches the
-  // constructor
-  // assertThrows BadTypeException passed after adding validation
   @Test
   void testFloatEntry() throws BadTypeException {
     tryEntry = new Entry(1.0f);
@@ -35,7 +26,6 @@ class TestEntry {
     assertTrue(tryEntry.getType() == Type.NUMBER);
   }
 
-  // Test 2
   @Test
   void testSymbolEntry() throws BadTypeException {
     tryEntry = new Entry(Symbol.DIVIDE);
@@ -52,7 +42,6 @@ class TestEntry {
   }
 
 
-  // Test 3
   @Test
   void testStringEntry() throws BadTypeException {
     tryEntry = new Entry("Hello");
@@ -68,8 +57,6 @@ class TestEntry {
     assertTrue(tryEntry.getType() == Type.STRING);
   }
 
-  // Test 4
-  // Created methods: hashCode and equals
   @Test
   void testHashAndEquals() {
     tryEntry = new Entry("Hello");
@@ -102,9 +89,6 @@ class TestEntry {
     assertFalse(entry3.equals(entry2));
   }
 
-  // Test5
-  // Initially faked the return value
-  // Added toString method
   @Test
   void testToString() {
     tryEntry = new Entry(6.0f);
