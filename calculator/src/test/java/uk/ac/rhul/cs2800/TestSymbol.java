@@ -8,8 +8,6 @@ import org.junit.jupiter.api.Test;
 class TestSymbol {
   private Symbol trySymbol;
 
-  // Test 1
-  // Created Symbol enum
   @Test
   void testNames() {
     assertEquals("LEFT_BRACKET", Symbol.LEFT_BRACKET.name());
@@ -21,9 +19,6 @@ class TestSymbol {
     assertEquals("INVALID", Symbol.INVALID.name());
   }
 
-  // Test 2
-  // Return value initially faked
-  // Added toString method
   @Test
   void testToString() {
     assertEquals("(", Symbol.LEFT_BRACKET.toString());
@@ -35,7 +30,6 @@ class TestSymbol {
     assertEquals("Invalid", Symbol.INVALID.toString());
   }
 
-  // Test 3
   @Test
   void testAssignedToString() {
     trySymbol = Symbol.LEFT_BRACKET;

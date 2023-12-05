@@ -15,20 +15,17 @@ class TestStack {
     tryStack = new Stack();
   }
 
-  
   @Test
   void testNewStack() {
     assertEquals(tryStack.size(), 0, "Test if a newly created stack has a size of 0");
   }
 
-  
   @Test
   void testPush() {
     tryStack.push(new Entry(1));
     assertEquals(tryStack.size(), 1, "Test if pushing an element increments stack size.");
   }
-  
-  
+
   @Test
   void testPushMultipleTypes() {
     tryStack.push(new Entry("Hello"));
@@ -38,7 +35,6 @@ class TestStack {
         "Test if pushing 3 elements of different types increments stack size");
   }
 
-  
   @Test
   void testPushMany() {
     for (int i = 0; i < 1000; i++) {
@@ -47,9 +43,6 @@ class TestStack {
     assertEquals(tryStack.size(), 1000, "Test if 1000 items can be added to the stack");
   }
 
-
-  
-  
   @Test
   void testPop() {
     tryStack.push(new Entry("Dog"));
@@ -57,7 +50,6 @@ class TestStack {
     tryStack.pop();
     assertEquals(tryStack.size(), 1, "Test if popping an element decrements stack size");
   }
-
 
   @Test
   void testPopMultiple() {
@@ -68,13 +60,11 @@ class TestStack {
     assertEquals(tryStack.size(), 0, "Test if popping both elements brings stack to 0");
   }
 
-
   @Test
   void testPopEmpty() {
     EmptyStackException e =
         assertThrows(EmptyStackException.class, () -> tryStack.pop(), "Can't pop an empty stack");
   }
-
 
   @Test
   void testPopReturn() throws EmptyStackException, BadTypeException {
@@ -84,14 +74,12 @@ class TestStack {
     assertEquals(tryStack.size(), 1, "Test if popping an element decrements stack size");
   }
 
-
   @Test
   void testTopEmpty() {
     EmptyStackException e = assertThrows(EmptyStackException.class, () -> tryStack.top(),
         "Can't use top on an empty stack");
   }
 
-  
   @Test
   void testTop() throws EmptyStackException, BadTypeException {
     tryStack.push(new Entry("Dog"));
@@ -101,7 +89,6 @@ class TestStack {
     assertEquals(tryStack.top().getString(), "Cat", "Test if the top of the stack is equal to cat");
   }
 
-  
   @Test
   void testAllOps() throws EmptyStackException, BadTypeException {
     for (int i = 0; i < 1000; i++) {
