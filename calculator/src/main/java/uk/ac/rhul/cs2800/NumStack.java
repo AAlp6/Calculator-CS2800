@@ -5,7 +5,7 @@ import java.util.EmptyStackException;
 /**
  * A specialised stack for storing numbers and only numbers.
  * 
- * @author Alex Aleksandar
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
 public class NumStack {
   Stack noStack = new Stack();

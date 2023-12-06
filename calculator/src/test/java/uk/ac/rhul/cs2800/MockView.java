@@ -14,19 +14,17 @@ public class MockView implements ViewInterface {
     evaluateMethodToBeNotified = evaluate;
   }
 
+  @Override
+  public void addCalculateObserver(Runnable f) {
+    // TODO Auto-generated method stub
+
+  }
+
   public void addChangeCalculationObserver(Consumer<Boolean> isAdder) {
     setAdderToBeNotified = isAdder;
   }
 
   public void startView() {
-
-  }
-
-  // ------NEWER--
-
-  @Override
-  public void addCalculateObserver(Runnable f) {
-    // TODO Auto-generated method stub
 
   }
 
@@ -47,4 +45,5 @@ public class MockView implements ViewInterface {
     // TODO Auto-generated method stub
 
   }
+
 }

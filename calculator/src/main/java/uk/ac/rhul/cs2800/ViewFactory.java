@@ -4,7 +4,7 @@ package uk.ac.rhul.cs2800;
  * A class to create the view of choice for the user, they can choose between a GUI view or an Ascii
  * view.
  * 
- * @author Alex Aleksandar
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
 public class ViewFactory {
 

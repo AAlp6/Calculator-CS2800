@@ -4,8 +4,7 @@ package uk.ac.rhul.cs2800;
  * An Enum containing the possible types a user input can take in the interface. If a type is not
  * recognised, it will be INVALID.
  * 
- * @author Alex Aleksandar
- * 
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
 
 public enum Type {

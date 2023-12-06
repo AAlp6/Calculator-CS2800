@@ -4,8 +4,7 @@ package uk.ac.rhul.cs2800;
  * An Enum containing the possible symbols a user input can take in the interface. If a symbol is
  * not recognised, it will be INVALID.
  * 
- * @author Alex Aleksandar
- * 
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
 
 enum Symbol {
