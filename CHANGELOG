@@ -1,0 +1,11 @@
+Release_1.11:
+    - Created a new class "ViewFactory".
+    - Updated the driver file to use ViewFactory to choose between Ascii and GUI view (MVC). 
+    - Both the Ascii view and GUI view launch and operate as intended (albeit without the functionality implemented yet).
+
+Release_1.1:
+    - GUI view now operational
+    - specialised stacks (numStack, stringStack, opStack) implemented.
+
+Release 1.0:
+    - The initial release, views do not work.
