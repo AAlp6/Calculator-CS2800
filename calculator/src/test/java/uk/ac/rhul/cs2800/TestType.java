@@ -6,7 +6,7 @@ import org.junit.jupiter.api.Test;
 
 class TestType {
   private Type tryType;
-  
+
   @Test
   void testNames() {
     assertEquals("STRING", Type.STRING.name());

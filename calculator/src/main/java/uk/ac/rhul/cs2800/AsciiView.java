@@ -6,6 +6,8 @@ import java.util.function.Consumer;
 /**
  * Skeleton code for a terminal based calculator that reads an expression from the user and
  * evaluates it and prints out the answer.
+ * 
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
 public class AsciiView implements ViewInterface {
   // The current question that the calculator must solve: entered like ?3*(5+4)
@@ -17,7 +19,11 @@ public class AsciiView implements ViewInterface {
   // This method changes how the calculator will evaluate the question
   Consumer<OpType> setCalculatorType = null;
 
-
+  /**
+   * Creates a text-based menu which allows the user to perform operations/calculations. Characters
+   * read from the user input determines what the calculator will perform, e.g 'Q' will quit the
+   * calculator
+   */
   private void menu() {
     Scanner s = new Scanner(System.in);
     boolean finished = false;
@@ -32,7 +38,7 @@ public class AsciiView implements ViewInterface {
           break;
         case 'Q':
           System.out.println("Bye");
-          finished = true;
+          finished = true; // Break loop and end application
           break;
         default:
           help();
@@ -41,6 +47,9 @@ public class AsciiView implements ViewInterface {
     s.close();
   }
 
+  /**
+   * Outputs the list of valid commands that the calculator recognises and can perform.
+   */
   private void help() {
     System.out.println("Use one of the following:");
     System.out.println("  ?Expression - to set expression");

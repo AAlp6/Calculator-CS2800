@@ -5,7 +5,7 @@ import java.util.EmptyStackException;
 /**
  * A specialised stack for storing symbols and only symbols.
  * 
- * @author Alex Aleksandar
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
 public class OpStack {
   Stack opStack = new Stack();

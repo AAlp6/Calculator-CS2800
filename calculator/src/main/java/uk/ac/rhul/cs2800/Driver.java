@@ -3,7 +3,7 @@ package uk.ac.rhul.cs2800;
 /**
  * A driver class that sets up the MVC framework and begins the application.
  * 
- * @author Alex Aleksandar
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
 public class Driver {
 
@@ -23,5 +23,6 @@ public class Driver {
     new CalcController(model, view);
     // All ready so begin the interface.
     view.startView();
+
   }
 }

@@ -8,8 +8,7 @@ import java.util.List;
  * An implementation of a stack which will contain Entry objects. A stack can store: string, float
  * or symbol entries.
  * 
- * @author Alex Aleksandar
- * 
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
 public class Stack {
 
