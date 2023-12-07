@@ -14,6 +14,8 @@ import javafx.stage.Stage;
 
 /**
  * This class provides a resizeable JavaFx GUI for the calculator MVC.
+ * 
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
 
 public class CalcView extends Application implements ViewInterface {
@@ -35,7 +37,6 @@ public class CalcView extends Application implements ViewInterface {
   // Methods for registering an observer and for
   // accessing user data in the UI
   // These methods build the Observer/Observable pattern
-
 
   @Override
   public void addCalculateObserver(Runnable f) {
@@ -74,6 +75,7 @@ public class CalcView extends Application implements ViewInterface {
     primaryStage.setTitle("MVC/Observer/fxml");
     primaryStage.show();
   }
+
 
   // DO NOT CHANGE ANYTHING BELOW THIS COMMENT
   /////////////////////////////////////////////////////////////////////////////////

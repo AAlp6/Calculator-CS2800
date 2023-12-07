@@ -7,8 +7,6 @@ import org.junit.jupiter.api.Test;
 class TestType {
   private Type tryType;
 
-  // Test 1
-  // Created Type enum
   @Test
   void testNames() {
     assertEquals("STRING", Type.STRING.name());
@@ -17,9 +15,6 @@ class TestType {
     assertEquals("INVALID", Type.INVALID.name());
   }
 
-  // Test 2
-  // Return value initially faked
-  // Added toString method
   @Test
   void testToString() {
     assertEquals("String", Type.STRING.toString());
@@ -28,7 +23,6 @@ class TestType {
     assertEquals("Invalid", Type.INVALID.toString());
   }
 
-  // Test 3
   @Test
   void testAssignedToString() {
     // Making sure to test each type

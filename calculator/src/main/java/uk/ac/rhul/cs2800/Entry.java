@@ -6,7 +6,7 @@ import java.util.Objects;
  * A container class used to store either a String , Float or Symbol input by the user with its type
  * (type is assumed to invalid unless there is an appropriate constructor supplied).
  * 
- * @author Alex Aleksandar
+ * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  * 
  */
 

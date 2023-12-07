@@ -5,7 +5,7 @@
   <groupId>uk.ac.rhul.cs2800</groupId>
   <artifactId>calculator</artifactId>
   <packaging>jar</packaging>
-  <version>1.0-SNAPSHOT</version>
+  <version>1.11-SNAPSHOT</version>
   <name>CS2800 Calculator</name>
 
   <properties>
@@ -133,7 +133,7 @@
         <artifactId>javafx-maven-plugin</artifactId>
         <version>0.0.8</version>
         <configuration>
-          <mainClass>application.Driver</mainClass>
+          <mainClass>uk.ac.rhul.cs2800.Driver</mainClass>
         </configuration>
         <executions>
           <execution>
@@ -158,7 +158,7 @@
           </descriptorRefs>
           <archive>
             <manifest>
-              <mainClass>application.Driver</mainClass>
+              <mainClass>uk.ac.rhul.cs2800.Driver</mainClass>
             </manifest>
           </archive>
         </configuration>
