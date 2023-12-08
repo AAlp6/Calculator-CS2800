@@ -9,6 +9,7 @@ package uk.ac.rhul.cs2800;
 public class CalcController {
   private CalcModel myModel;
   private ViewInterface myView;
+  private boolean isInfix;
 
   /**
    * Used to handle a calculation, it is notified whenever a calculation is required.

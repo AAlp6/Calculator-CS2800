@@ -19,6 +19,7 @@ public class RevPolCalc implements Calculator {
    * Returns the result of the evaluation.
    * 
    * @param what - The string input to be evaluated
+   * @param infix - Whether the calc is in infix
    * @return The result of the evaluation
    * @throws InvalidExpression is thrown if an expression that could not be evaluated was passed
    */
