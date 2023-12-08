@@ -5,7 +5,7 @@ package uk.ac.rhul.cs2800;
  * 
  * @author Alex Aleksandar (alex.aleksandar.2022@live.rhul.ac.uk)
  */
-public class StandardCalc {
+public class StandardCalc implements Calculator {
   OpStack values;
   RevPolCalc rpCalc;
 
@@ -24,7 +24,7 @@ public class StandardCalc {
    * @return The result of the evaluation
    * @throws InvalidExpression is thrown if an expression that could not be evaluated was passed
    */
-  public float evaluate(String what) throws InvalidExpression {
+  public float evaluate(String what, Boolean infix) throws InvalidExpression {
     return 0.0f;
   }
 

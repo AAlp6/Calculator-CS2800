@@ -16,7 +16,7 @@ class TestStandardCalc {
   @Test
   public void testEvaluate() throws InvalidExpression {
     standCalc = new StandardCalc();
-    assertTrue(standCalc.evaluate("Expression") == 0.0f);
+    assertTrue(standCalc.evaluate("Expression", true) == 0.0f);
   }
 
 }

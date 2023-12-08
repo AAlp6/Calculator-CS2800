@@ -16,7 +16,7 @@ class TestRevPolCalc {
   @Test
   public void testEvaluate() throws InvalidExpression {
     rpCalc = new RevPolCalc();
-    assertTrue(rpCalc.evaluate("Expression") == 0.0f);
+    assertTrue(rpCalc.evaluate("Expression", false) == 0.0f);
   }
 
 }
