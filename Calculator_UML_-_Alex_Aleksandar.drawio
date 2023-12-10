@@ -1,0 +1,383 @@
+<mxfile host="app.diagrams.net" modified="2023-12-10T15:16:38.041Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:120.0) Gecko/20100101 Firefox/120.0" etag="vwpfT6IbXRvwhp3Llb6f" version="22.1.7" type="onedrive">
+  <diagram name="Page-1" id="OvjVClJuk1xHEKzARnEW">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-1" value="\" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#eeeeee;" vertex="1" parent="1">
+          <mxGeometry x="40" y="-2250" width="1080" height="1370" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-2" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;cs2800: Entry&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin: 4px 0px 0px; text-align: center;&quot;&gt;Used to store either a String, Float or Symbol input by the user with its type&lt;b&gt;.&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Attributes:&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-number: float&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-symbol: Symbol&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-str: String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-type: Type&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;b&gt;Responsibilities:&lt;br&gt;&lt;/b&gt;&lt;/span&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&amp;lt;&amp;lt;Constructor&amp;gt;&amp;gt; &lt;span style=&quot;background-color: initial;&quot;&gt;+Entry(value: float)&lt;/span&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&amp;lt;&amp;lt;Constructor&amp;gt;&amp;gt; +Entry(which: Symbol)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&amp;lt;&amp;lt;Constructor&amp;gt;&amp;gt; +Entry(str: String)&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getType(): Type&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getString(): String -&amp;gt; throws BadTypeException&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getSymbol(): Symbol -&amp;gt; throws BadTypeException &lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;+getValue(): float -&amp;gt; &lt;/span&gt;throws BadTypeException &lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="330" y="-1182" width="320" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-4" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;These attributes represent the possible types an entry can take, they can only be one (e.g an entry can&#39;t be a number and a symbol).&amp;nbsp; &amp;nbsp; &lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="-1120" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-6" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.002;entryY=0.31;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-4" target="oVw0zaSPiWieT9tgMVNL-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="-1130" as="sourcePoint" />
+            <mxPoint x="380" y="-1180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-7" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.364;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-4" target="oVw0zaSPiWieT9tgMVNL-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="360" y="-1070" as="sourcePoint" />
+            <mxPoint x="400" y="-1080" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-8" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.004;entryY=0.411;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-4" target="oVw0zaSPiWieT9tgMVNL-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="360" y="-1070" as="sourcePoint" />
+            <mxPoint x="419" y="-1085" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-9" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;The type of the entry being used, e.g a number entry would be Type.number  &lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="140" y="-1030" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-10" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.001;entryY=0.475;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-9" target="oVw0zaSPiWieT9tgMVNL-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="360" y="-1070" as="sourcePoint" />
+            <mxPoint x="419" y="-1057" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-11" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;cs2800: Symbol&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;An Enum containing the possible symbol/tokens a user input can take in the interface.&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;div&gt;&lt;hr&gt;&lt;b&gt;&amp;nbsp;Attributes:&lt;/b&gt;&lt;/div&gt;&lt;div&gt;-symbol: String&lt;br&gt;&lt;/div&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;LEFT_BRACKET(&quot;(&quot;)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;RIGHT_BRACKET&lt;/u&gt;&lt;u&gt;(&quot;)&quot;)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;TIME(&quot;*&quot;)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;DIVIDE(&quot;/&quot;)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;PLUS(&quot;+&quot;)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;MINUS(&quot;-&quot;)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;INVALID(&quot;Invalid&quot;)&lt;/u&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilities:&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;div&gt;&amp;lt;&amp;lt;Constructor&amp;gt;&amp;gt; &lt;span style=&quot;background-color: initial;&quot;&gt;+Symbol(symbol: String)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;+toString()&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;&lt;br&gt;&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;&lt;br&gt;&lt;/u&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="830" y="-1460" width="270" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-13" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;enumeration&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;cs2800: Type&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&amp;nbsp;An Enum containing the possible types a user input can take in the interface.&lt;/p&gt;&lt;div&gt;&lt;hr&gt;&lt;b&gt;&amp;nbsp;Attributes:&lt;/b&gt;&lt;/div&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-type: String&lt;br&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;STRING(&quot;String&quot;)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;NUMBER(&quot;Number&quot;)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;SYMBOL(&quot;Symbol&quot;)&lt;/u&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;INVALID(&quot;Invalid&quot;)&lt;/u&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilities:&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;div&gt;&amp;lt;&amp;lt;Constructor&amp;gt;&amp;gt; +Type(symbol: String)&lt;/div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;+toString()&lt;/span&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;u&gt;&lt;br&gt;&lt;/u&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#ffcc99;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="830" y="-1147" width="270" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-15" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;cs2800:Stack&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;An implementation of a stack which will contain Entry objects. A stack can store: string, float or symbol entries&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Attributes: &lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-entryStack: List&amp;lt;Entry&amp;gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-size: int&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilites:&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+size(): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+isEmpty(): boolean&lt;br&gt; &lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ push(newEntry: Entry): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ pop(): Entry&amp;nbsp; -&amp;gt; throws EmptyStackException&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ top(): Entry -&amp;gt; throws EmptyStackException&lt;br&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="425" y="-1450" width="320" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-25" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;cs2800: NumStack&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;A specialised stack for storing numbers and only numbers.&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Attributes: &lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-noStack: Stack&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilites:&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+size(): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+isEmpty(): boolean&lt;br&gt; &lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ push(Entry): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ pop(): float -&amp;gt; throws EmptyStackException,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;BadTypeException&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ top(): foat -&amp;gt; throws EmptyStackException,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;BadTypeException&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="60" y="-1740" width="330" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-26" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;cs2800: &lt;/b&gt;&lt;b&gt;StrStack&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;A specialised stack for storing strings and only strings.&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Attributes: &lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-strStack: Stack&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilites:&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+size(): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+isEmpty(): boolean&lt;br&gt; &lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ push(Entry): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ pop(): String -&amp;gt; throws EmptyStackException,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;BadTypeException&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ top(): String -&amp;gt; throws EmptyStackException,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;BadTypeException&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="425" y="-1740" width="320" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-27" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;cs2800: &lt;/b&gt;&lt;b&gt;OpStack&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;A specialised stack for storing symbols and only symbols.&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Attributes: &lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-opStack: Stack&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilites:&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+size(): int&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+isEmpty(): boolean&lt;br&gt; &lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ push(Entry): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ pop(): Symbols -&amp;gt; throws EmptyStackException,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;BadTypeException&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ top(): Symbols -&amp;gt; throws EmptyStackException,&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;BadTypeException&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#cce5ff;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="780" y="-1740" width="320" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-34" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Use a facade to hide details (as revPol caculation only uses a stack with numeric values)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="90" y="-1330" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-35" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.187;entryY=1.012;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-34" target="oVw0zaSPiWieT9tgMVNL-25">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-70" y="-1535" as="sourcePoint" />
+            <mxPoint x="-11" y="-1550" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-36" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Use a facade to hide details (as shunting algorithm only uses a symbol stack)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="940" y="-1813.75" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-37" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Use a facade to hide details (Shunting algorithm requires reversing an expression in order to evaluate left to right)&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="590" y="-1820" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-38" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-37" target="oVw0zaSPiWieT9tgMVNL-26">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="40" y="-1615" as="sourcePoint" />
+            <mxPoint x="60" y="-1615" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-39" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-36" target="oVw0zaSPiWieT9tgMVNL-27">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1030" y="-1740" as="sourcePoint" />
+            <mxPoint x="1010" y="-1720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oVw0zaSPiWieT9tgMVNL-40" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;cs2800: RevPolishCalc&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;A Calculator mode used to evaluate reverse polish string expressions.&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Attributes: &lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-values: NumStack&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilites:&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&amp;lt;&amp;lt;Constructor&amp;gt;&amp;gt; +RevPolCalc()&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ evaluate(what: String, infix: boolean) -&amp;gt; throws InvalidExpression&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#ffff88;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="60" y="-2000" width="290" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-1" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;cs2800: StandardCalc&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;A Calculator mode used to evaluate infix string expressions.&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Attributes: &lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-values: OpStack&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-rpCalc: RevPolCalc&lt;br&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilites:&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&amp;lt;&amp;lt;Constructor&amp;gt;&amp;gt; +StandardCalc()&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ evaluate(what: String, infix: boolean) -&amp;gt; throws InvalidExpression&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#ffff88;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="810" y="-2000" width="290" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-2" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;cs2800: Calculator&lt;br&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;A calculator capable of decoding a String as an arithmetic expression and evaluating the answer.&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilites:&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ evaluate(what: String, infix: boolean) -&amp;gt; throws InvalidExpression&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#ffff88;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="440" y="-1980" width="290" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-8" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;model&amp;gt;&amp;gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;b&gt;cs2800:CalcModel&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;Evaluates an expression - the evaluation can be Standard (infix) or reverse polish.&lt;i&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- revPolish: Calculator&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;- standard: Calculator&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Responsibilites:&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&amp;lt;&amp;lt;Constructor&amp;gt;&amp;gt; +CalcModel()&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ evaluate(expr: String, infix: Boolean): float&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#ffcccc;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="450" y="-2195" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-12" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Evaluates a String as a reverse Polish expression&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="60" y="-2080" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-14" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Evaluates a String as&lt;br&gt;an infix expression&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="820" y="-2080" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-15" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Allows calculation of String Expressions&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="380" y="-1820" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-16" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-15" target="91_KLelCvbvVLXOrqa7a-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="-1750" as="sourcePoint" />
+            <mxPoint x="660" y="-1730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-17" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-12" target="oVw0zaSPiWieT9tgMVNL-40">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="470" y="-1810" as="sourcePoint" />
+            <mxPoint x="575" y="-1830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-18" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-14" target="91_KLelCvbvVLXOrqa7a-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="140" y="-2010" as="sourcePoint" />
+            <mxPoint x="143" y="-1990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-20" value="&lt;b&gt;&lt;font style=&quot;font-size: 30px;&quot;&gt;Model Assembly&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="460" y="-2250" width="260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-21" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#eeeeee;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="-2250" width="610" height="410" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-22" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;font color=&quot;#000000&quot;&gt;&amp;lt;&amp;lt;controller&amp;gt;&amp;gt;&lt;/font&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;b&gt;&lt;font color=&quot;#000000&quot;&gt;cs2800: CalcController&lt;/font&gt;&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;The controller that sits between the calculator model that does actual evaluation and the view&lt;br&gt;&amp;nbsp;that is the part the user interfaces with.&lt;/font&gt;&lt;i&gt;&lt;b&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;&lt;font color=&quot;#000000&quot;&gt;Attributes:&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;-myModel: CalcModel&lt;br&gt;-myView: ViewInterface&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;-isInfix : boolean&lt;/font&gt;&lt;/p&gt;&lt;hr&gt;&lt;b&gt;&amp;nbsp;&lt;font color=&quot;#000000&quot;&gt;Responsiblities:&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;&amp;lt;&amp;lt;Constructor&amp;gt;&amp;gt; &lt;/font&gt;&lt;font color=&quot;#000000&quot;&gt;+CalcController(model: CalcModel, view: ViewInterface)&lt;br&gt;&lt;/font&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;+handleCalculation(): void&lt;br&gt;+handleTypeChange(): void&lt;/font&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#d0cee2;strokeColor=#56517e;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="-2180" width="350" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-23" value="&lt;b&gt;&lt;font style=&quot;font-size: 30px;&quot;&gt;Controller&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="-2240" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-24" value="" style="endArrow=open;html=1;rounded=0;endFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-22" target="91_KLelCvbvVLXOrqa7a-8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1100" y="-2100" as="sourcePoint" />
+            <mxPoint x="1150" y="-2150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-26" value="Create a view and model, this will add itself as an observer to the view so that (asynchronous) changes can be observed" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="-2190" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-27" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-26" target="91_KLelCvbvVLXOrqa7a-22">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1662" y="-2075" as="sourcePoint" />
+            <mxPoint x="1655" y="-2055" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-38" value="" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#eeeeee;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="-1840" width="610" height="960" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-39" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;Interface&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;cs2800: ViewInterface&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;Allows the controller and the view to properly work together.&lt;br&gt;&lt;/p&gt;&lt;hr&gt;&amp;nbsp;&lt;b&gt;&lt;font color=&quot;#000000&quot;&gt;Responsiblities:&lt;/font&gt;&lt;/b&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+getExpression(): String&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+setAnswer(String): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addCalculateObserver(f: Runnable): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+addTypeObserver(Consumer&amp;lt;OpType&amp;gt;): void&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+startView(): void&lt;br&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="-1100" width="330" height="167.5" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-40" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;view&amp;gt;&amp;gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;b&gt;cs2800: AsciiView&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;A terminal based calculator that reads an expression from the user, evaluates it and prints out the answer&lt;i&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Attributes:&lt;/b&gt;&lt;br&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;-question: String&lt;/p&gt;&lt;hr&gt;&lt;div&gt;&lt;b&gt;&amp;nbsp;&lt;font color=&quot;#000000&quot;&gt;Responsiblities:&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;+menu(): void&lt;/div&gt;&lt;div&gt;+help(): void&lt;br&gt;&lt;/div&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1135" y="-1465" width="235" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-41" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;view&amp;gt;&amp;gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;b&gt;cs2800: CalcView&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;Provides a resizeable JavaFx GUI for the calculator MVC&lt;i&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;Attributes&lt;/b&gt;&lt;b&gt;&lt;font color=&quot;#000000&quot;&gt;:&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;/p&gt;&lt;div&gt;&amp;nbsp;-calcButton: Button (FXML)&lt;/div&gt;&lt;div&gt;&amp;nbsp;-infixCalculatorButton: ToggleButton (FXML)&lt;/div&gt;&amp;nbsp;-inputField: TextField (FXML)&lt;div&gt;&amp;nbsp;-revPolishCalculatorButton: ToggleButton (FXML)&lt;/div&gt;&lt;div&gt;&amp;nbsp;-totalField: TextField (FXML)&lt;/div&gt;&lt;div&gt;&lt;hr&gt;&lt;b&gt;&lt;font color=&quot;#000000&quot;&gt;&amp;nbsp;Responsiblities:&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&amp;nbsp;+&lt;/font&gt;&lt;font color=&quot;#000000&quot;&gt;start(): void -&amp;gt; throws IOException&lt;br&gt;&lt;/font&gt;&lt;/div&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="-1465" width="270" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-45" value="&lt;b&gt;&lt;font style=&quot;font-size: 30px;&quot;&gt;View Assembly&lt;br&gt;&lt;/font&gt;&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="-1830" width="240" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-46" value="A text-based view" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="-1227" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-47" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;A graphical window with: an input field, an answer field, and reverse polish, standard and calculate buttons&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1530" y="-1210" width="180" height="71.25" as="geometry" />
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-49" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-46" target="91_KLelCvbvVLXOrqa7a-40">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1300" y="-1580" as="sourcePoint" />
+            <mxPoint x="1185" y="-1535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-50" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-47" target="91_KLelCvbvVLXOrqa7a-41">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1165" y="-1597" as="sourcePoint" />
+            <mxPoint x="1200" y="-1570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-51" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.23;entryY=-0.007;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-22" target="91_KLelCvbvVLXOrqa7a-40">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2207" y="-2160" as="sourcePoint" />
+            <mxPoint x="1295" y="-1860" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1190" y="-1740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-53" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-22" target="91_KLelCvbvVLXOrqa7a-41">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1360" y="-1920" as="sourcePoint" />
+            <mxPoint x="1270" y="-1750" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1680" y="-1750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-60" value="" style="endArrow=block;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endFill=0;dashed=1;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-1" target="91_KLelCvbvVLXOrqa7a-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="750" y="-1970" as="sourcePoint" />
+            <mxPoint x="840" y="-1800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-61" value="" style="endArrow=block;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=0;dashed=1;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-41" target="91_KLelCvbvVLXOrqa7a-39">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1285" y="-1717" as="sourcePoint" />
+            <mxPoint x="1375" y="-1547" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-62" value="" style="endArrow=block;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endFill=0;dashed=1;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-40" target="91_KLelCvbvVLXOrqa7a-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="-1970" as="sourcePoint" />
+            <mxPoint x="440" y="-1800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="91_KLelCvbvVLXOrqa7a-64" value="" style="endArrow=block;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=0;dashed=1;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-40" target="91_KLelCvbvVLXOrqa7a-39">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1435" y="-1714" as="sourcePoint" />
+            <mxPoint x="1375" y="-1547" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-3" value="" style="endArrow=diamondThin;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endFill=1;endSize=14;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-40" target="91_KLelCvbvVLXOrqa7a-8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="423" y="-1990" as="sourcePoint" />
+            <mxPoint x="548" y="-2010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-4" value="" style="endArrow=diamondThin;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endFill=1;endSize=14;" edge="1" parent="1" source="91_KLelCvbvVLXOrqa7a-1" target="91_KLelCvbvVLXOrqa7a-8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="215" y="-1990" as="sourcePoint" />
+            <mxPoint x="595" y="-2030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-5" value="" style="endArrow=diamondThin;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endFill=1;endSize=14;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-15" target="oVw0zaSPiWieT9tgMVNL-26">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="950" y="-1410" as="sourcePoint" />
+            <mxPoint x="595" y="-1450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-8" value="" style="endArrow=diamondThin;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endFill=1;endSize=14;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-15" target="oVw0zaSPiWieT9tgMVNL-25">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="595" y="-1440" as="sourcePoint" />
+            <mxPoint x="595" y="-1500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-9" value="" style="endArrow=diamondThin;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endFill=1;endSize=14;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-15" target="oVw0zaSPiWieT9tgMVNL-27">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="595" y="-1440" as="sourcePoint" />
+            <mxPoint x="235" y="-1500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-10" value="&lt;b style=&quot;background-color: rgb(238, 238, 238);&quot;&gt;Facade&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="414" y="-1480.054054054054" as="geometry" />
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-13" value="" style="endArrow=diamondThin;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endFill=1;endSize=14;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-2" target="oVw0zaSPiWieT9tgMVNL-15">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="530" y="-1160" as="sourcePoint" />
+            <mxPoint x="530" y="-1220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-14" value="&lt;font style=&quot;font-size: 13px;&quot;&gt;0..*&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="510" y="-1199.9090909090905" as="geometry" />
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-15" value="" style="endArrow=diamondThin;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.004;entryY=0.452;entryDx=0;entryDy=0;endFill=0;endSize=14;entryPerimeter=0;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-11" target="oVw0zaSPiWieT9tgMVNL-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="770" y="-1169.9099999999999" as="sourcePoint" />
+            <mxPoint x="770" y="-1229.9099999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-18" value="" style="endArrow=diamondThin;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endFill=0;endSize=14;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#000000;" edge="1" parent="1" source="oVw0zaSPiWieT9tgMVNL-13" target="oVw0zaSPiWieT9tgMVNL-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="840" y="-1305" as="sourcePoint" />
+            <mxPoint x="750" y="-1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-19" value="&lt;font style=&quot;font-size: 9px;&quot;&gt;This is thrown if a getter that does not match the constructor is used.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="670" y="-1010" width="140" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="gnQdJf2h3aEfj0d3j97x-21" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.797;entryY=0.936;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="gnQdJf2h3aEfj0d3j97x-19" target="oVw0zaSPiWieT9tgMVNL-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="360" y="-995" as="sourcePoint" />
+            <mxPoint x="435" y="-1039" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-1" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Raised when an entry object uses a getter that does match its&lt;br&gt;&amp;nbsp;* constructor.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="220" y="-1440" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-3" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.333;entryY=0.913;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="q_i-m0HMSgT39TZ8rWsz-1" target="oVw0zaSPiWieT9tgMVNL-25">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="-1430" as="sourcePoint" />
+            <mxPoint x="153" y="-1500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-5" value="Used to handle a calculation, it is notified whenever a calculation is required." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="-2060" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-6" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.414;entryY=0.88;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="q_i-m0HMSgT39TZ8rWsz-5" target="91_KLelCvbvVLXOrqa7a-22">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1620" y="-2090" as="sourcePoint" />
+            <mxPoint x="1505" y="-2065" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-7" value="Used to process a type change, it is notified whenever an expression type change is required." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1530" y="-1950" width="170" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-8" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.443;entryY=0.96;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="q_i-m0HMSgT39TZ8rWsz-7" target="91_KLelCvbvVLXOrqa7a-22">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1535" y="-2020" as="sourcePoint" />
+            <mxPoint x="1300" y="-1960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-9" value="&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&amp;lt;&amp;lt;factory&amp;gt;&amp;gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;b&gt;cs2800: ViewFactory&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-top:4px;text-align:center;&quot;&gt;&lt;i&gt;&lt;b&gt;&amp;nbsp;&lt;/b&gt;&lt;/i&gt;Creates the view of choice for the user, they can choose between a GUI view or an Ascii view.&lt;i&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/i&gt;&lt;/p&gt;&lt;hr&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;b&gt;&lt;font color=&quot;#000000&quot;&gt;Responsiblities:&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;+create(type: String): ViewInterface&lt;/font&gt;&lt;b&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;fontSize=12;fontFamily=Helvetica;html=1;whiteSpace=wrap;fillColor=#cdeb8b;strokeColor=#36393d;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="-1760" width="390" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-10" value="" style="endArrow=open;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=0;" edge="1" parent="1" source="q_i-m0HMSgT39TZ8rWsz-9" target="91_KLelCvbvVLXOrqa7a-40">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1195" y="-1450" as="sourcePoint" />
+            <mxPoint x="1240" y="-1500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-12" value="" style="endArrow=open;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.534;entryY=-0.001;entryDx=0;entryDy=0;endFill=0;entryPerimeter=0;" edge="1" parent="1" source="q_i-m0HMSgT39TZ8rWsz-9" target="91_KLelCvbvVLXOrqa7a-41">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1435" y="-1690" as="sourcePoint" />
+            <mxPoint x="1240" y="-1640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-16" value="&lt;span style=&quot;background-color: rgb(238, 238, 238);&quot;&gt;Implements&lt;/span&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="1440" y="-1182.004054054054" as="geometry">
+            <mxPoint x="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-17" value="Implements" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="400" y="-1920.004054054054" as="geometry" />
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-18" value="Implements" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="770" y="-1920.004054054054" as="geometry" />
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-20" value="&lt;b style=&quot;background-color: rgb(238, 238, 238);&quot;&gt;Facade&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="585" y="-1480.054054054054" as="geometry" />
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-21" value="&lt;b style=&quot;background-color: rgb(238, 238, 238);&quot;&gt;Facade&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="760" y="-1480.054054054054" as="geometry" />
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-22" value="&lt;b style=&quot;background-color: rgb(238, 238, 238);&quot;&gt;Creates&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="1340" y="-1560.004054054054" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-25" value="&lt;b style=&quot;background-color: rgb(238, 238, 238);&quot;&gt;Creates&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="1500" y="-1560.004054054054" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-26" value="&lt;b style=&quot;background-color: rgb(238, 238, 238);&quot;&gt;Observer&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="1370" y="-1590.004054054054" as="geometry">
+            <mxPoint x="-153" y="-191" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-27" value="&lt;b style=&quot;background-color: rgb(238, 238, 238);&quot;&gt;Observer&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;" connectable="0" vertex="1" parent="1">
+          <mxGeometry x="1770" y="-1590.004054054054" as="geometry">
+            <mxPoint x="-153" y="-191" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-28" value="The type of view to be created" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+          <mxGeometry x="1201" y="-1625" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="q_i-m0HMSgT39TZ8rWsz-29" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="q_i-m0HMSgT39TZ8rWsz-28" target="q_i-m0HMSgT39TZ8rWsz-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1197" y="-1640" as="sourcePoint" />
+            <mxPoint x="1255" y="-1690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
